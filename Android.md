@@ -1,6 +1,4 @@
 ## Download
-
-### Android
 First, you can add this repository to the root of your project `build.gradle` file under the **`allprojects`**.
 
 ```gradle
