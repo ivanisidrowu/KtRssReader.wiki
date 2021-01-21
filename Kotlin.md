@@ -39,3 +39,8 @@ val model: AutoMixChannel = AutoMixParser().parse()
 ## Custom Data and Parsers
 
 We will release this feature in the next release! 😁
+
+## Samples
+
+You can check out our **[tests](https://github.com/ivanisidrowu/KtRssReader/tree/master/kotlin/src/test/java/tw/ktrssreader/kotlin)** as samples.
+
