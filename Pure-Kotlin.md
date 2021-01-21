@@ -1,0 +1,20 @@
+## Data Models
+
+Before we get into the basic API usage, let's talk about the data models in KtRssReader. KtRssReader provides 4 model classes and custom annotations for you to get different kinds of tags you need. You can check on [Data Models](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models).
+
+## Parsers
+
+We provide 4 general parsers, `RssStandardParser`, `GoogleParser`, `ITunesParser`, and `AutoMixParser`.
+Those 4 parsers will output the [data models](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models) we mentioned.
+
+For example,
+```kotlin
+val rssModel: RssStandardChannel = RssStandardParser().parse()
+val googleModel: GoogleChannel = GoogleParser().parse()
+val itunesModel: ITunesChannel = ITunesParser().parse()
+val model: AutoMixChannel = AutoMixParser().parse()
+```
+
+## Custom Data and Parsers
+
+We will release this feature in the next release! 😁
