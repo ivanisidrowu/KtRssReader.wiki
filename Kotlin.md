@@ -20,7 +20,7 @@ dependencies {
 
 If you want to customize data format, you have to add these dependencies.
 
-```
+```gradle
 apply plugin: 'kotlin-kapt'
 
 dependencies {
@@ -57,7 +57,7 @@ In KtRssReader, we provide annotations to let you define custom models. Don't fo
 
 To enable Kotlin parser generator, you must add the following `kapt` arguments in your `build.gradle` file.
 
-```groovy
+```gradle
 kapt {
     arguments {
         arg("pureKotlinParser", true)
