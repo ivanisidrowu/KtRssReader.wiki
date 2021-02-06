@@ -14,7 +14,7 @@ Then, add this dependency to the `build.gradle` file in app directory.
 
 ```gradle
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.0.2"
+    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.1.0"
 }
 ```
 
