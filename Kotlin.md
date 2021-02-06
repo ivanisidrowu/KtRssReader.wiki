@@ -38,7 +38,104 @@ val model: AutoMixChannel = AutoMixParser().parse()
 
 ## Custom Data and Parsers
 
-We will release this feature in the next release! 😁
+### Custom Data
+
+In KtRssReader, we provide annotations to let you define custom models. Don't forget to **rebuild** the project after defining custom data classes with annotations! This is REALLY important.
+
+#### `@RssTag`
+
+Params:
+- `name`: The tag name in `String`.
+- `order`: Custom parsing order array. The type in the array is `OrderType` enum. 3 types are available, `RSS_STANDARD`, `ITUNES`, `GOOGLE`. The default order array is `[OrderType.RSS_STANDARD, OrderType.ITUNES, OrderType.GOOGLE]`. When parsing the RSS feed, the parser will follow the order to find the available value for the property. Take the default order array as an example, the parser will check the RSS standard tag value first, if it has a value, it will not check the iTunes tag and put the RSS standard tag value to the custom model. Otherwise, it will continue to find an available value.
+
+Class example:
+```kotlin
+@RssTag(name = "channel")
+data class MyChannel(
+    val title: String?,
+    @RssTag(name = "author", order = [OrderType.ITUNES, OrderType.RSS_STANDARD])
+    val name: String?,
+): Serializable
+```
+Data example:
+```xml
+<channel>
+    <title>the title</title>
+    <author>the author</author>
+    <itunes:author>itunes author</itunes:author>
+</channel>
+```
+
+#### `@RssAttribute`
+
+Params:
+- `name`: The name of the attribute.
+
+Class example:
+```kotlin
+@RssTag(name = "category")
+data class Category(
+    @RssAttribute(name = "title")
+    val categoryTitle: String?,
+): Serializable
+```
+
+Data example:
+```xml
+<category title = "the title">this is a category</category>
+```
+
+The value of the `categoryTitle` will be `"the title"`.
+
+#### `@RssValue`
+
+Get the value inside a tag.
+
+Class example:
+```kotlin
+@RssTag(name = "category")
+data class Category(
+    @RssValue
+    val value: String?,
+    @RssAttribute
+    val title: String?,
+): Serializable
+```
+
+Data example:
+```xml
+<category title = "the title">this is a category</category>
+```
+
+In this case, the property `value` of the data class will be `"this is a category"`.
+
+#### `@RssRawData`
+
+An annotation to let you parse tags with specific raw data in RSS feed.
+
+Params:
+- rawTags: It's an array that contains tag names you would like to parse, and the parser will follow the order of the array to find tag candidates.
+
+Class example:
+```kotlin
+@RssTag(name = "channel")
+data class RawRssData(
+    @RssRawData(rawTags = ["googleplay:author", "itunes:author"])
+    val author: String?,
+    val title: String?,
+): Serializable
+```
+
+Data example:
+```xml
+<channel>
+    <itunes:author>itunes author</itunes:author>
+    <titile>title</title>
+</channel>
+```
+
+The parsing result of the `author`, in this case, will be `"itunes author"` because the tag `<googleplay:author>` does not exist in the data. So the parser uses the backup tag `<itunes:author>` defined in `@RssRawData`.
+
 
 ## Samples
 
