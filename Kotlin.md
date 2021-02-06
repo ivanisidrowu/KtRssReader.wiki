@@ -23,7 +23,7 @@ dependencies {
 
 Before we get into the basic API usage, let's talk about the data models in KtRssReader. KtRssReader provides 4 model classes and custom annotations for you to get different kinds of tags you need. You can check on [Data Models](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models).
 
-## Parsers
+## General Data Parsers
 
 We provide 4 general parsers, `RssStandardParser`, `GoogleParser`, `ITunesParser`, and `AutoMixParser`.
 Those 4 parsers will output the [data models](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models) we mentioned.
@@ -36,7 +36,7 @@ val itunesModel: ITunesChannel = ITunesParser().parse()
 val model: AutoMixChannel = AutoMixParser().parse()
 ```
 
-## Custom Data and Parsers
+## Custom Data Parsers
 
 ### Custom Data
 
