@@ -42,6 +42,18 @@ val model: AutoMixChannel = AutoMixParser().parse()
 
 In KtRssReader, we provide annotations to let you define custom models. Don't forget to **rebuild** the project after defining custom data classes with annotations! This is REALLY important.
 
+## Setup
+
+To enable Kotlin parser generator, you must add the following `kapt` arguments in your `build.gradle` file.
+
+```groovy
+kapt {
+    arguments {
+        arg("pureKotlinParser", true)
+    }
+}
+```
+
 #### `@RssTag`
 
 Params:
