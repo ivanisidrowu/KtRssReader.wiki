@@ -18,6 +18,17 @@ dependencies {
 }
 ```
 
+If you want to customize data format, you have to add these dependencies.
+
+```
+apply plugin: 'kotlin-kapt'
+
+dependencies {
+    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.1.0"
+    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.1.0"
+    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.1.0"
+}
+```
 
 ## Data Models
 
