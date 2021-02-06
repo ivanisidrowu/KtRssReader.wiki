@@ -4,16 +4,15 @@
   * [Google Play Podcast](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models#google-play-podcast-format)
   * [Mix (All together)](https://github.com/ivanisidrowu/KtRssReader/wiki/Data-Models#auto-mix-data)
   * [Tags Mapping Table](https://github.com/ivanisidrowu/KtRssReader/blob/master/TAGS_MAPPING_TABLE.md)
-* **Kotlin**
-  * Download
-  * General Data Format
-  * Custom Data Format
-  * Usage
-  * Samples 
+* **[Kotlin](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin)**
+  * [Download](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#download)
+  * [General Data Parsers](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#general-data-parsers)
+  * [Custom Data Parsers](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#custom-data-parsers)  
+  * [Samples](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#custom-data-parsers)
 * **[Android](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#reader-config)**
   * [Download](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#download)
-  * [General Data Format](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#data-models)
-  * [Custom Data Format](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#custom-data)
+  * [General Data Formats](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#data-models)
+  * [Custom Data Formats](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#custom-data)
   * [Usage](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#how-to-use-ktrssreader)
   * [Config](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#config)
   * [Samples](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#samples)
