@@ -9,7 +9,7 @@
   * [General Data Parsers](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#general-data-parsers)
   * [Custom Data Parsers](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#custom-data-parsers)  
   * [Samples](https://github.com/ivanisidrowu/KtRssReader/wiki/Kotlin#custom-data-parsers)
-* **[Android](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#reader-config)**
+* **[Android](https://github.com/ivanisidrowu/KtRssReader/wiki/Android)**
   * [Download](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#download)
   * [General Data Formats](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#data-models)
   * [Custom Data Formats](https://github.com/ivanisidrowu/KtRssReader/wiki/Android#custom-data)
