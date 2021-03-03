@@ -41,10 +41,10 @@ Those 4 parsers will output the [data models](https://github.com/ivanisidrowu/Kt
 
 For example,
 ```kotlin
-val rssModel: RssStandardChannel = RssStandardParser().parse()
-val googleModel: GoogleChannel = GoogleParser().parse()
-val itunesModel: ITunesChannel = ITunesParser().parse()
-val model: AutoMixChannel = AutoMixParser().parse()
+val rssModel: RssStandardChannel = RssStandardParser().parse(xmlContet)
+val googleModel: GoogleChannel = GoogleParser().parse(xmlContent)
+val itunesModel: ITunesChannel = ITunesParser().parse(xmlContent)
+val model: AutoMixChannel = AutoMixParser().parse(xmlContent)
 ```
 
 ## Custom Data Parsers
