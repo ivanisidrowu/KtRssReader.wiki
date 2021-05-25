@@ -14,7 +14,7 @@ Then, add this dependency to the `build.gradle` file in app directory.
 
 ```gradle
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.1.1"
+    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.1.2"
 }
 ```
 
@@ -24,9 +24,9 @@ If you want to customize data format, you have to add these dependencies.
 apply plugin: 'kotlin-kapt'
 
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.1.1"
-    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.1.1"
-    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.1.1"
+    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.1.2"
+    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.1.2"
+    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.1.2"
 }
 ```
 
