@@ -210,6 +210,29 @@ PodcastChannelReader.flowRead(rssSource)
 // Coroutines
 val coResult: PodcastChannel = PodcastChannelReader.coRead(rss)
 ```
+### With Custom fetcher
+1. Implement your custom fetcher with the `Fetcher` interface.
+
+```kotlin
+class XmlFetcher : Fetcher {
+
+    override fun fetch(url: String, charset: Charset?): String {
+        val request = Request.Builder()
+            .url(url)
+            .header("User-Agent", "custom user agent")
+            .build()
+        val response = OkHttpClient().newCall(request).execute()
+        return response.body?.toString() ?: throw IOException("Failed to get the response body!")
+    }
+
+}
+```
+2. Use it in the `read`, `coRead`, and `flowRead`.
+```kotlin
+val customFetcher = XmlFetcher()
+val result = Reader.read<RssStandardChannelData>(url = rssSource, fetcher = cutsomFetcher)
+```
+
 
 ### Clear Cache
 
