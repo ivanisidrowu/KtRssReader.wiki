@@ -9,12 +9,23 @@ allprojects {
   }
 }
 ```
+or add Jitpack in `settings.gradle`
+
+```
+ependencyResolutionManagement {
+    ...
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' } // Add this line
+    }
+}
+```
 
 Then, add this dependency to the `build.gradle` file in app directory.
 
 ```gradle
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.1.2"
+    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.2.1"
 }
 ```
 
@@ -24,9 +35,9 @@ If you want to customize data format, you have to add these dependencies.
 apply plugin: 'kotlin-kapt'
 
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.1.2"
-    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.1.2"
-    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.1.2"
+    implementation "com.github.ivanisidrowu.KtRssReader:kotlin:v2.2.1"
+    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.2.1"
+    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.2.1"
 }
 ```
 
