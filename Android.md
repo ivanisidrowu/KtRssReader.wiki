@@ -25,19 +25,19 @@ Then, add this dependency to the `build.gradle` file in app directory.
 
 ```gradle
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.2.1"
+    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.2.3"
 }
 ```
 
 If you want to customize data format, you have to add these dependencies.
 
 ```gradle
-apply plugin: 'kotlin-kapt'
+apply plugin: 'com.google.devtools.ksp'
 
 dependencies {
-    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.2.1"
-    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.2.1"
-    kapt "com.github.ivanisidrowu.KtRssReader:processor:v2.2.1"
+    implementation "com.github.ivanisidrowu.KtRssReader:android:v2.2.3"
+    implementation "com.github.ivanisidrowu.KtRssReader:annotation:v2.2.3"
+    ksp "com.github.ivanisidrowu.KtRssReader:processor:v2.2.3"
 }
 ```
 
